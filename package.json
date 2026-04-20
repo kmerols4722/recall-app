@@ -1,0 +1,15 @@
+{
+  "name": "recall",
+  "version": "1.0.0",
+  "description": "Personal memory bank app",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "sql.js": "^1.12.0"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
